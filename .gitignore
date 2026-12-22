@@ -1,9 +1,0 @@
-# Environment
-.env
-
-# Local data
-chats.json
-
-# Python
-__pycache__/
-*.pyc
